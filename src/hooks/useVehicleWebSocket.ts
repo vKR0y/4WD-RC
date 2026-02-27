@@ -200,6 +200,12 @@ export function useVehicleWebSocket({
 
   const sendGpio = useCallback(
     (pin: number, gpioState: boolean) => {
+      // Optimista UI frissítés: azonnal frissítjük a lokális állapotot,
+      // nem várunk a szerver visszajelzésére
+      setState((prev) => ({
+        ...prev,
+        gpioStates: { ...prev.gpioStates, [pin]: gpioState },
+      }));
       sendMessage({ type: "gpio", pin, state: gpioState });
     },
     [sendMessage]
