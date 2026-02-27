@@ -1,0 +1,27 @@
+# RC Jármű szerver függőségek
+# Telepítés: pip install -r requirements.txt
+
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# WebSocket
+websockets>=13.0
+
+# GPIO és PWM (Raspberry Pi)
+# pigpio>=1.78  # Raspberry Pi-n: sudo apt install pigpio python3-pigpio
+
+# PID szabályozás
+simple-pid>=2.0.0
+
+# WebRTC (videó/audio stream)
+aiortc>=1.9.0
+av>=13.0.0
+
+# ADC (feszültség mérés)
+# spidev>=3.6  # MCP3008 SPI ADC
+# smbus2>=0.4  # ADS1115 I2C ADC
+
+# Egyéb
+python-multipart>=0.0.12
+aiofiles>=24.0.0
