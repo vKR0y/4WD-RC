@@ -14,6 +14,9 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] RC jármű vezérlő szoftvercsomag - teljes implementáció
+  - Szerver: FastAPI WebSocket, motor PWM+PID, enkóder figyelés, kamera PTZ, ADC, GPIO, WebRTC
+  - Kliens: Teljes képernyős videó overlay UI, joystick, GPIO gombok, média vezérlők, telemetria, üzenetpanel
 
 ## Current Structure
 
